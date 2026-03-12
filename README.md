@@ -35,8 +35,6 @@ node src/index.js
 
 ## Tips
 
-Make sure .env is not pushed to GitHub (it's in .gitignore).
 
 Users should copy .env.example and fill in their own token and channel ID.
-
 You can customize embed colors and styles in src/events/messageCreate.js
